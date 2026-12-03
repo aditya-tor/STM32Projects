@@ -14,4 +14,13 @@
 - Cathode of the LED is connected to the resistor. The other terminal of the is connected to the GND to complete the circuit.
 - The blinking implemented uses the same logic as that of the OnboardLED project
 
+## Project 3: CANloopback
+- This project implements CAN in loopback mode within an STM32 Nucleo G474RET6.
+- The result observed will be the blinking of the internal LED and a hexadecimal dataset printed on the serial monitor.
+- The PA12 and PA11 pins were configured for FDCAN implementation.
+- PA12 acts as the transmitter TX and PA11 acts as the receiver RX.
+- The microcontroller pin 'PA5' was configured as it is internally mapped to the onboard user LED 'LD2'.
+- <img width="422" height="405" alt="Screenshot 2026-12-03 221306" src="https://github.com/user-attachments/assets/8a1ffc5c-349d-4935-aadf-624c4bb76f78" />
+- The blinking implemented uses the same logic as that of the OnboardLED project.
+
 
