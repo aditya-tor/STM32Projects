@@ -23,4 +23,7 @@
 - <img width="422" height="405" alt="Screenshot 2026-12-03 221306" src="https://github.com/user-attachments/assets/8a1ffc5c-349d-4935-aadf-624c4bb76f78" />
 - The blinking implemented uses the same logic as that of the OnboardLED project.
 
-
+## Project 4: CAN
+- This project implements CAN in normal mode between two STM32 Nucleo G474RET6 boards.
+- The same CubeMX configuration as CANloopback project is used.
+- The result observed is: One board blinking 5 times at 150ms blink rate and the other board blinking 3 times at 250ms blink rate.
